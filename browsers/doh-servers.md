@@ -8,35 +8,46 @@
 
 <style>
 :root { color-scheme: dark; }
-* , *::before, *::after { box-sizing: border-box; }
-html, body { width: 100%; max-width: 100%; overflow-x: hidden; }
+*, *::before, *::after { box-sizing: border-box; min-width: 0; }
+html, body {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  overflow-x: hidden !important;
+}
 body {
-  margin: 0;
   background: #101827;
   color: #f4f7fb;
   font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 .markdown-body, main, article, .container-lg, .wrapper {
+  width: 100%;
   max-width: 900px;
   min-width: 0;
   margin-left: auto;
   margin-right: auto;
-  padding-left: 16px;
-  padding-right: 16px;
+  padding-left: 14px;
+  padding-right: 14px;
 }
-h1, h2, h3 { color: #f4f7fb; overflow-wrap: anywhere; }
-p, li { color: #d7e0eb; overflow-wrap: anywhere; }
+h1, h2, h3, p, li { max-width: 100%; overflow-wrap: anywhere; }
+h1, h2, h3 { color: #f4f7fb; }
+p, li { color: #d7e0eb; }
 a { color: #8fc5ff; }
 table {
-  width: 100%;
-  max-width: 100%;
+  display: block;
+  width: 100% !important;
+  max-width: 100% !important;
+  overflow: hidden !important;
   border-collapse: separate;
   border-spacing: 0;
   table-layout: fixed;
   color: #f4f7fb;
 }
+thead, tbody, tr { max-width: 100%; min-width: 0; }
 th, td {
-  min-width: 0;
+  min-width: 0 !important;
+  max-width: 100%;
   padding: 10px;
   border: 1px solid #34465c;
   overflow-wrap: anywhere;
@@ -47,27 +58,37 @@ th { background: #24364c; }
 td { background: #1b293b; }
 pre, code { max-width: 100%; white-space: pre-wrap; overflow-wrap: anywhere; }
 .copy-host {
-  display: inline-block;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  width: auto !important;
   max-width: 100%;
-  min-height: 40px;
-  padding: 8px 10px;
-  border: 1px solid #53677f;
+  min-height: 38px;
+  padding: 7px 12px;
+  border: 1px solid #79b8ff;
   border-radius: 9px;
-  background: #24364c;
+  background: linear-gradient(180deg, #365778 0%, #243d59 100%);
   color: #ffffff;
   font: inherit;
-  font-size: .95rem;
+  font-size: .92rem;
+  font-weight: 700;
+  line-height: 1.35;
   overflow-wrap: anywhere;
   word-break: break-word;
   white-space: normal;
   text-align: left;
+  box-shadow: 0 2px 0 #142235, inset 0 1px 0 rgb(255 255 255 / 13%);
   cursor: pointer;
   -webkit-tap-highlight-color: transparent;
 }
-.copy-host:active { background: #344b66; }
+.copy-host:active {
+  background: #42688e;
+  transform: translateY(1px);
+  box-shadow: 0 1px 0 #142235;
+}
 .copy-status {
   display: inline-block;
-  margin-left: 6px;
+  margin-left: 7px;
   color: #55d68b;
   font-size: .85em;
   font-weight: 700;
@@ -75,26 +96,28 @@ pre, code { max-width: 100%; white-space: pre-wrap; overflow-wrap: anywhere; }
 @media (max-width: 640px) {
   body { font-size: 15px; }
   .markdown-body, main, article, .container-lg, .wrapper {
-    padding-left: 12px;
-    padding-right: 12px;
+    padding-left: 11px;
+    padding-right: 11px;
   }
-  table, tbody { display: block; width: 100%; }
+  table, tbody { display: block; width: 100% !important; }
   thead { display: none; }
-  tbody { display: grid; gap: 12px; }
+  tbody { display: grid; gap: 11px; }
   tr {
     display: grid;
     width: 100%;
+    max-width: 100%;
     min-width: 0;
     overflow: hidden;
-    border: 1px solid #34465c;
-    border-radius: 14px;
+    border: 1px solid #344b63;
+    border-radius: 13px;
     background: #1b293b;
   }
   td {
     display: block;
-    width: 100%;
-    min-width: 0;
-    padding: 10px 12px;
+    width: 100% !important;
+    max-width: 100%;
+    min-width: 0 !important;
+    padding: 10px 11px;
     border: 0;
     border-bottom: 1px solid #34465c;
     background: transparent;
@@ -102,17 +125,21 @@ pre, code { max-width: 100%; white-space: pre-wrap; overflow-wrap: anywhere; }
   td:last-child { border-bottom: 0; }
   td::before {
     display: block;
-    margin-bottom: 4px;
+    margin-bottom: 5px;
     color: #b6c2d1;
-    font-size: .78rem;
+    font-size: .76rem;
     font-weight: 700;
     letter-spacing: .04em;
   }
   td:nth-child(1)::before { content: "СЕРВИС"; }
   td:nth-child(2)::before { content: "АДРЕС ДЛЯ КОПИРОВАНИЯ"; }
   td:nth-child(3)::before { content: "НАЗНАЧЕНИЕ"; }
-  .copy-host { display: block; width: 100%; }
-  .copy-status { display: block; margin: 5px 0 0; }
+  .copy-host {
+    display: inline-flex !important;
+    width: auto !important;
+    max-width: 100%;
+  }
+  .copy-status { display: inline-block; margin: 5px 0 0 7px; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; }
