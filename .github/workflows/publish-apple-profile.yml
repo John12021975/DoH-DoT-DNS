@@ -1,0 +1,24 @@
+name: Publish Apple DNS profile
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7.0.1
+        with:
+          ref: main
+
+      - name: Create release and attach profile
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create apple-dns-v1 apple/doh-profile.mobileconfig \
+            --title "Apple DNS profile" \
+            --notes "Apple DNS-over-HTTPS configuration profile. Review the listed DNS providers before installation."

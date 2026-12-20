@@ -1,0 +1,117 @@
+# Браузеры — DNS-over-HTTPS
+
+Полные адреса ниже предназначены для браузеров и приложений, которые позволяют вручную задать DNS-over-HTTPS (DoH).
+
+Нажмите на синюю кнопку с адресом нужного сервера — полный DoH URL скопируется в буфер обмена, а рядом появится надпись «Скопировано». Затем откройте настройки браузера, выберите пользовательского поставщика защищённого DNS и вставьте скопированный адрес.
+
+Для браузера нужен **полный URL**, начинающийся с `https://` и обычно заканчивающийся на `/dns-query`. Не удаляйте протокол, путь или порт, если он указан.
+
+<style>
+.copy-host {
+  display: inline-block;
+  max-width: 100%;
+  padding: 5px 7px;
+  border: 1px solid #53677f;
+  border-radius: 6px;
+  background: #1b293b;
+  color: #8fc5ff;
+  font: inherit;
+  overflow-wrap: anywhere;
+  text-align: left;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.copy-host:active { background: #2b4059; }
+.copy-status {
+  display: inline-block;
+  margin-left: 6px;
+  color: #218838;
+  font-size: .85em;
+  font-weight: 700;
+}
+</style>
+
+## Сетевые и универсальные резолверы
+
+| Сервис | DoH URL | Назначение |
+|---|---|---|
+| malw.link | <button type="button" class="copy-host" data-copy="https://dns.malw.link/dns-query" aria-label="Скопировать https://dns.malw.link/dns-query">https://dns.malw.link/dns-query</button><span class="copy-status" aria-live="polite"></span> | DNS с фильтрацией нежелательных доменов |
+| Cloudflare Gateway | <button type="button" class="copy-host" data-copy="https://5u35p8m9i7.cloudflare-gateway.com/dns-query" aria-label="Скопировать https://5u35p8m9i7.cloudflare-gateway.com/dns-query">https://5u35p8m9i7.cloudflare-gateway.com/dns-query</button><span class="copy-status" aria-live="polite"></span> | Персональный DNS-адрес Gateway |
+| Xbox-DNS | <button type="button" class="copy-host" data-copy="https://xbox-dns.ru/dns-query" aria-label="Скопировать https://xbox-dns.ru/dns-query">https://xbox-dns.ru/dns-query</button><span class="copy-status" aria-live="polite"></span> | Публичный DNS |
+| GeoHide DNS | <button type="button" class="copy-host" data-copy="https://dns.geohide.ru:8443/dns-query" aria-label="Скопировать https://dns.geohide.ru:8443/dns-query">https://dns.geohide.ru:8443/dns-query</button><span class="copy-status" aria-live="polite"></span> | Публичный DNS |
+| Comss.one | <button type="button" class="copy-host" data-copy="https://dns.comss.one/dns-query" aria-label="Скопировать https://dns.comss.one/dns-query">https://dns.comss.one/dns-query</button><span class="copy-status" aria-live="polite"></span> | Публичный DNS |
+| NullsProxy DNS | <button type="button" class="copy-host" data-copy="https://dns.nullsproxy.com/dns-query" aria-label="Скопировать https://dns.nullsproxy.com/dns-query">https://dns.nullsproxy.com/dns-query</button><span class="copy-status" aria-live="polite"></span> | Публичный DNS |
+| AstraCat | <button type="button" class="copy-host" data-copy="https://dns.astracat.ru/dns-query" aria-label="Скопировать https://dns.astracat.ru/dns-query">https://dns.astracat.ru/dns-query</button><span class="copy-status" aria-live="polite"></span> | Публичный DNS |
+
+## Резолверы с акцентом на конфиденциальность
+
+| Сервис | DoH URL | Назначение |
+|---|---|---|
+| Digitale-Gesellschaft | <button type="button" class="copy-host" data-copy="https://dns.digitale-gesellschaft.ch/dns-query" aria-label="Скопировать https://dns.digitale-gesellschaft.ch/dns-query">https://dns.digitale-gesellschaft.ch/dns-query</button><span class="copy-status" aria-live="polite"></span> | Публичный DNS |
+| Digitale-Gesellschaft 2 | <button type="button" class="copy-host" data-copy="https://dns2.digitale-gesellschaft.ch/dns-query" aria-label="Скопировать https://dns2.digitale-gesellschaft.ch/dns-query">https://dns2.digitale-gesellschaft.ch/dns-query</button><span class="copy-status" aria-live="polite"></span> | Альтернативный DNS |
+| LibreDNS | <button type="button" class="copy-host" data-copy="https://doh.libredns.gr/dns-query" aria-label="Скопировать https://doh.libredns.gr/dns-query">https://doh.libredns.gr/dns-query</button><span class="copy-status" aria-live="polite"></span> | Публичный DNS |
+| UncensoredDNS Anycast | <button type="button" class="copy-host" data-copy="https://anycast.uncensoreddns.org/dns-query" aria-label="Скопировать https://anycast.uncensoreddns.org/dns-query">https://anycast.uncensoreddns.org/dns-query</button><span class="copy-status" aria-live="polite"></span> | Anycast-адрес DNS |
+| UncensoredDNS Unicast | <button type="button" class="copy-host" data-copy="https://unicast.uncensoreddns.org/dns-query" aria-label="Скопировать https://unicast.uncensoreddns.org/dns-query">https://unicast.uncensoreddns.org/dns-query</button><span class="copy-status" aria-live="polite"></span> | Unicast-адрес DNS |
+| SWITCH | <button type="button" class="copy-host" data-copy="https://dns.switch.ch/dns-query" aria-label="Скопировать https://dns.switch.ch/dns-query">https://dns.switch.ch/dns-query</button><span class="copy-status" aria-live="polite"></span> | Академический DNS |
+| Quad9 | <button type="button" class="copy-host" data-copy="https://dns.quad9.net/dns-query" aria-label="Скопировать https://dns.quad9.net/dns-query">https://dns.quad9.net/dns-query</button><span class="copy-status" aria-live="polite"></span> | Защита от известных вредоносных доменов |
+| RethinkDNS | <button type="button" class="copy-host" data-copy="https://basic.rethinkdns.com/dns-query" aria-label="Скопировать https://basic.rethinkdns.com/dns-query">https://basic.rethinkdns.com/dns-query</button><span class="copy-status" aria-live="polite"></span> | Фильтрация по настройкам сервиса |
+| Control D Unfiltered | <button type="button" class="copy-host" data-copy="https://freedns.controld.com/p0/dns-query" aria-label="Скопировать https://freedns.controld.com/p0/dns-query">https://freedns.controld.com/p0/dns-query</button><span class="copy-status" aria-live="polite"></span> | Без фильтрации |
+| Control D Malware | <button type="button" class="copy-host" data-copy="https://freedns.controld.com/p2/dns-query" aria-label="Скопировать https://freedns.controld.com/p2/dns-query">https://freedns.controld.com/p2/dns-query</button><span class="copy-status" aria-live="polite"></span> | Фильтрация вредоносных доменов |
+
+## Публичные и универсальные резолверы
+
+| Сервис | DoH URL | Назначение |
+|---|---|---|
+| Google Public DNS | <button type="button" class="copy-host" data-copy="https://dns.google/dns-query" aria-label="Скопировать https://dns.google/dns-query">https://dns.google/dns-query</button><span class="copy-status" aria-live="polite"></span> | Универсальный публичный DNS |
+| OpenDNS | <button type="button" class="copy-host" data-copy="https://doh.opendns.com/dns-query" aria-label="Скопировать https://doh.opendns.com/dns-query">https://doh.opendns.com/dns-query</button><span class="copy-status" aria-live="polite"></span> | Публичный DNS Cisco OpenDNS |
+| NextDNS | <button type="button" class="copy-host" data-copy="https://dns.nextdns.io/dns-query" aria-label="Скопировать https://dns.nextdns.io/dns-query">https://dns.nextdns.io/dns-query</button><span class="copy-status" aria-live="polite"></span> | Настраиваемый DNS |
+| Cloudflare | <button type="button" class="copy-host" data-copy="https://1dot1dot1dot1.cloudflare-dns.com/dns-query" aria-label="Скопировать https://1dot1dot1dot1.cloudflare-dns.com/dns-query">https://1dot1dot1dot1.cloudflare-dns.com/dns-query</button><span class="copy-status" aria-live="polite"></span> | Универсальный публичный DNS |
+| Cloudflare Classic | <button type="button" class="copy-host" data-copy="https://cloudflare-dns.com/dns-query" aria-label="Скопировать https://cloudflare-dns.com/dns-query">https://cloudflare-dns.com/dns-query</button><span class="copy-status" aria-live="polite"></span> | Универсальный публичный DNS |
+| Cloudflare ODoH | <button type="button" class="copy-host" data-copy="https://odoh.cloudflare-dns.com/dns-query" aria-label="Скопировать https://odoh.cloudflare-dns.com/dns-query">https://odoh.cloudflare-dns.com/dns-query</button><span class="copy-status" aria-live="polite"></span> | Oblivious DNS-over-HTTPS |
+| Cloudflare Malware Filter | <button type="button" class="copy-host" data-copy="https://security.cloudflare-dns.com/dns-query" aria-label="Скопировать https://security.cloudflare-dns.com/dns-query">https://security.cloudflare-dns.com/dns-query</button><span class="copy-status" aria-live="polite"></span> | Фильтрация вредоносных доменов |
+| AdGuard DNS | <button type="button" class="copy-host" data-copy="https://dns.adguard-dns.com/dns-query" aria-label="Скопировать https://dns.adguard-dns.com/dns-query">https://dns.adguard-dns.com/dns-query</button><span class="copy-status" aria-live="polite"></span> | Фильтрация рекламы и трекеров |
+| AdGuard DNS Unfiltered | <button type="button" class="copy-host" data-copy="https://unfiltered.adguard-dns.com/dns-query" aria-label="Скопировать https://unfiltered.adguard-dns.com/dns-query">https://unfiltered.adguard-dns.com/dns-query</button><span class="copy-status" aria-live="polite"></span> | Без фильтрации |
+| Yandex DNS Basic | <button type="button" class="copy-host" data-copy="https://common.dot.dns.yandex.net/dns-query" aria-label="Скопировать https://common.dot.dns.yandex.net/dns-query">https://common.dot.dns.yandex.net/dns-query</button><span class="copy-status" aria-live="polite"></span> | Базовый DNS |
+| Yandex DNS Safe | <button type="button" class="copy-host" data-copy="https://safe.dot.dns.yandex.net/dns-query" aria-label="Скопировать https://safe.dot.dns.yandex.net/dns-query">https://safe.dot.dns.yandex.net/dns-query</button><span class="copy-status" aria-live="polite"></span> | Фильтрация по политике сервиса |
+| DNS.sb | <button type="button" class="copy-host" data-copy="https://doh.sb/dns-query" aria-label="Скопировать https://doh.sb/dns-query">https://doh.sb/dns-query</button><span class="copy-status" aria-live="polite"></span> | Публичный DNS |
+
+## Настройка в браузере
+
+1. Откройте настройки браузера.
+2. Найдите раздел **Безопасность**, **Конфиденциальность** или **Защищённый DNS / DNS-over-HTTPS**.
+3. Включите защищённый DNS.
+4. Выберите **Пользовательский поставщик / Custom provider**.
+5. Нажмите на синюю кнопку нужного сервера выше, чтобы скопировать полный адрес.
+6. Вставьте адрес в поле поставщика DNS и сохраните настройку.
+
+**Где найти настройку:**
+
+- **Google Chrome:** Настройки → Конфиденциальность и безопасность → Безопасность → Использовать безопасный DNS → Пользовательский поставщик.
+- **Microsoft Edge:** Настройки → Конфиденциальность, поиск и службы → Безопасность → Использовать безопасный DNS → Выбрать поставщика службы → Ввести пользовательского поставщика.
+- **Mozilla Firefox:** Настройки → Приватность и защита → DNS через HTTPS. Откройте расширенные настройки защиты и выберите пользовательского поставщика.
+- **Brave:** Настройки → Безопасность и конфиденциальность → Безопасность → Использовать безопасный DNS → Пользовательский поставщик.
+
+Названия и расположение пунктов могут отличаться в зависимости от версии браузера. Если браузер не предлагает поле для пользовательского DoH URL, напрямую добавить адрес в нём нельзя.
+
+**Важно:** Safari не предоставляет отдельного поля для ввода пользовательского DoH-адреса в настройках самого браузера. На устройствах Apple защищённый DNS настраивается на уровне системы, например с помощью DNS-профиля.
+
+## Примечание
+
+Список включает адреса из исходной подборки. Наличие адреса в списке не подтверждает текущую доступность, скорость, отсутствие журналирования или фактическую политику фильтрации. Проверяйте параметры и политику оператора по его официальной документации.
+
+<script>
+(() => {
+  document.addEventListener("click", async (event) => {
+    const button = event.target.closest(".copy-host");
+    if (!button) return;
+    const status = button.nextElementSibling;
+    try {
+      await navigator.clipboard.writeText(button.dataset.copy);
+      status.textContent = "Скопировано";
+    } catch (_) {
+      status.textContent = "Не удалось скопировать";
+    }
+    window.setTimeout(() => { status.textContent = ""; }, 2200);
+  });
+})();
+</script>

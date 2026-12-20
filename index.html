@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="DNS-конфигурации для Android, iPhone, iPad, Mac и браузеров.">
+  <title>DNS-настройки — выберите устройство</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #101827;
+      --panel: #1b293b;
+      --panel-hover: #24364c;
+      --text: #f4f7fb;
+      --muted: #b6c2d1;
+      --accent: #79b8ff;
+      --line: #34465c;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 28px 18px 36px;
+      background: radial-gradient(ellipse at 50% -15%, #29415e 0, var(--bg) 58%);
+      color: var(--text);
+      font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    main { width: min(100%, 720px); margin: 0 auto; }
+    header { padding: 34px 4px 26px; text-align: center; }
+    .eyebrow {
+      margin: 0 0 12px;
+      color: var(--accent);
+      font-size: .78rem;
+      font-weight: 700;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+    h1 { margin: 0; font-size: clamp(2rem, 8vw, 3.1rem); line-height: 1.12; letter-spacing: -.04em; }
+    .intro { max-width: 520px; margin: 16px auto 0; color: var(--muted); }
+    .choices { display: grid; gap: 13px; }
+    .choice {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      min-height: 104px;
+      padding: 19px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: color-mix(in srgb, var(--panel) 94%, transparent);
+      color: inherit;
+      text-decoration: none;
+      transition: background .15s ease, border-color .15s ease, transform .15s ease;
+    }
+    .choice:hover, .choice:focus-visible {
+      background: var(--panel-hover);
+      border-color: var(--accent);
+      outline: none;
+    }
+    .choice:active { transform: scale(.99); }
+    .symbol {
+      display: grid;
+      flex: 0 0 54px;
+      width: 54px;
+      height: 54px;
+      place-items: center;
+      border-radius: 15px;
+      background: #2b4059;
+      font-size: 1.65rem;
+    }
+    .copy { flex: 1; min-width: 0; }
+    .copy strong { display: block; font-size: 1.15rem; }
+    .copy small { display: block; margin-top: 8px; color: var(--muted); font-size: .9rem; }
+    .apple-download {
+      display: block;
+      margin-top: 9px;
+      padding: 10px 12px;
+      border: 1px solid var(--accent);
+      border-radius: 11px;
+      background: #24364c;
+      color: #fff;
+      font-size: 1.02rem;
+      font-weight: 800;
+      line-height: 1.35;
+    }
+    .arrow { color: var(--accent); font-size: 1.5rem; }
+    .note {
+      margin-top: 22px;
+      padding: 16px 18px;
+      border: 1px solid var(--line);
+      border-radius: 15px;
+      color: var(--muted);
+      font-size: .9rem;
+    }
+    .note strong { color: var(--text); }
+    footer { padding: 24px 4px 0; color: #8998aa; text-align: center; font-size: .8rem; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">DNS · DoH · DoT</p>
+      <h1>Выберите своё устройство</h1>
+      <p class="intro">Инструкции и DNS-адреса для безопасного DNS-соединения. Откройте нужный раздел — там будут настройки и список серверов.</p>
+    </header>
+
+    <nav class="choices" aria-label="Выбор устройства или программы">
+      <a class="choice" href="./android/dot-servers.html">
+        <span class="symbol" aria-hidden="true">🤖</span>
+        <span class="copy">
+          <strong>Android</strong>
+          <small>Частный DNS · DNS-over-TLS · настройка</small>
+        </span>
+        <span class="arrow" aria-hidden="true">›</span>
+      </a>
+
+      <a class="choice" href="https://john12021975.github.io/DoH-DoT-DNS/apple/doh-profile.mobileconfig" download>
+        <span class="symbol" aria-hidden="true"></span>
+        <span class="copy">
+          <strong>Apple — iPhone, iPad и Mac</strong>
+          <span class="apple-download">Скачайте DNS-профиль с 28 конфигурациями, нажав на эту кнопку.</span>
+          <small>iPhone/iPad: после загрузки откройте Настройки → Профиль загружен → Установить. Если пункта «Профиль загружен» нет: Настройки → Основные → VPN и управление устройством → Установить. На Mac откройте загруженный профиль и следуйте инструкциям; найти профили можно в Системные настройки → Основные → Управление устройством.</small>
+        </span>
+        <span class="arrow" aria-hidden="true">↓</span>
+      </a>
+
+      <a class="choice" href="./browsers/doh-servers.html">
+        <span class="symbol" aria-hidden="true">🌐</span>
+        <span class="copy">
+          <strong>Браузеры</strong>
+          <small>DNS-over-HTTPS · готовые адреса серверов</small>
+        </span>
+        <span class="arrow" aria-hidden="true">›</span>
+      </a>
+    </nav>
+
+    <aside class="note">
+      <strong>Важно:</strong> DNS — не VPN. Он защищает DNS-запросы, но не перенаправляет весь интернет-трафик и не скрывает ваш IP-адрес. Перед использованием проверяйте политику выбранного DNS-провайдера.<br>
+      <strong>Отказ от ответственности:</strong> На сайте собраны ссылки и адреса DNS-сервисов сторонних операторов. Эти сервисы не принадлежат владельцу сайта, не управляются им и не находятся под его контролем. Владелец сайта не оказывает DNS-услуги и не определяет, как сторонние операторы обрабатывают запросы и данные пользователей. Вы самостоятельно выбираете провайдера и используете его сервис на свой риск. Доступность, скорость, безопасность, фильтрация и политика конфиденциальности зависят от соответствующего оператора и могут изменяться. Перед использованием ознакомьтесь с условиями и политикой конфиденциальности выбранного сервиса. Владелец сайта не гарантирует работу сторонних DNS-сервисов и не отвечает за их действия, сбои или последствия их использования в пределах, допускаемых применимым законодательством.
+    </aside>
+
+    <footer>Коллекция DNS-конфигураций · Материалы для самостоятельной настройки<br><a href="./legal.html">Правовая информация и сведения о DNS-провайдерах</a></footer>
+  </main>
+</body>
+</html>
