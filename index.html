@@ -86,15 +86,6 @@
       line-height: 1.35;
     }
     .arrow { color: var(--accent); font-size: 1.5rem; }
-    .note {
-      margin-top: 22px;
-      padding: 16px 18px;
-      border: 1px solid var(--line);
-      border-radius: 15px;
-      color: var(--muted);
-      font-size: .9rem;
-    }
-    .note strong { color: var(--text); }
     footer { padding: 24px 4px 0; color: #8998aa; text-align: center; font-size: .8rem; }
     @media (max-width: 600px) {
       body { padding: 18px 12px 28px; }
@@ -103,7 +94,6 @@
       .symbol { flex-basis: 44px; width: 44px; height: 44px; font-size: 1.4rem; }
       .copy small { font-size: .84rem; }
       .arrow { flex: 0 0 auto; }
-      .note { padding: 14px; overflow-wrap: anywhere; }
     }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { transition: none !important; }
@@ -146,11 +136,6 @@
         <span class="arrow" aria-hidden="true">›</span>
       </a>
     </nav>
-
-    <aside class="note">
-      <strong>Важно:</strong> DNS — не VPN. Он защищает DNS-запросы, но не перенаправляет весь интернет-трафик и не скрывает ваш IP-адрес. Перед использованием проверяйте политику выбранного DNS-провайдера.<br>
-      <strong>Отказ от ответственности:</strong> На сайте собраны ссылки и адреса DNS-сервисов сторонних операторов. Эти сервисы не принадлежат владельцу сайта, не управляются им и не находятся под его контролем. Владелец сайта не оказывает DNS-услуги и не определяет, как сторонние операторы обрабатывают запросы и данные пользователей. Вы самостоятельно выбираете провайдера и используете его сервис на свой риск. Доступность, скорость, безопасность, фильтрация и политика конфиденциальности зависят от соответствующего оператора и могут изменяться. Перед использованием ознакомьтесь с условиями и политикой конфиденциальности выбранного сервиса. Владелец сайта не гарантирует работу сторонних DNS-сервисов и не отвечает за их действия, сбои или последствия их использования в пределах, допускаемых применимым законодательством.
-    </aside>
 
     <footer>Коллекция DNS-конфигураций · Материалы для самостоятельной настройки<br><a href="./legal.html">Правовая информация и сведения о DNS-провайдерах</a></footer>
   </main>
