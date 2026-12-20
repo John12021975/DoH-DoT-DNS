@@ -56,7 +56,20 @@ th, td {
   white-space: normal;
 }
 th { background: #24364c; }
-td { background: #ffffff; color: #000000; }
+body .markdown-body table tbody tr td {
+  background: #ffffff !important;
+  color: #000000 !important;
+}
+body .markdown-body table tbody tr td p,
+body .markdown-body table tbody tr td span:not(.copy-status) {
+  color: #000000 !important;
+}
+body .markdown-body table tbody tr td .copy-host {
+  color: #ffffff !important;
+}
+body .markdown-body table tbody tr td .copy-status {
+  color: #55d68b !important;
+}
 
 pre, code { max-width: 100%; white-space: pre-wrap; overflow-wrap: anywhere; }
 .copy-host {
@@ -112,7 +125,7 @@ pre, code { max-width: 100%; white-space: pre-wrap; overflow-wrap: anywhere; }
     overflow: hidden;
     border: 1px solid #344b63;
     border-radius: 13px;
-    background: #ffffff;
+    background: #ffffff !important;
   }
   td {
     display: block;
@@ -122,7 +135,7 @@ pre, code { max-width: 100%; white-space: pre-wrap; overflow-wrap: anywhere; }
     padding: 10px 11px;
     border: 0;
     border-bottom: 1px solid #34465c;
-    background: transparent;
+    background: #ffffff !important;
   }
   td:last-child { border-bottom: 0; }
   td::before {
