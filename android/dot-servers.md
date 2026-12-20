@@ -8,32 +8,115 @@
 
 
 <style>
-html, body { max-width: 100%; overflow-x: clip; }
-*, *::before, *::after { box-sizing: border-box; }
-table { display: block; width: 100%; max-width: 100%; overflow-x: auto; }
-th, td { white-space: normal; overflow-wrap: anywhere; word-break: break-word; }
-pre, code { max-width: 100%; overflow-wrap: anywhere; }
+:root { color-scheme: dark; }
+* , *::before, *::after { box-sizing: border-box; }
+html, body { width: 100%; max-width: 100%; overflow-x: hidden; }
+body {
+  margin: 0;
+  background: #101827;
+  color: #f4f7fb;
+  font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+.markdown-body, main, article, .container-lg, .wrapper {
+  max-width: 900px;
+  min-width: 0;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+h1, h2, h3 { color: #f4f7fb; overflow-wrap: anywhere; }
+p, li { color: #d7e0eb; overflow-wrap: anywhere; }
+a { color: #8fc5ff; }
+table {
+  width: 100%;
+  max-width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  table-layout: fixed;
+  color: #f4f7fb;
+}
+th, td {
+  min-width: 0;
+  padding: 10px;
+  border: 1px solid #34465c;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  white-space: normal;
+}
+th { background: #24364c; }
+td { background: #1b293b; }
+pre, code { max-width: 100%; white-space: pre-wrap; overflow-wrap: anywhere; }
 .copy-host {
   display: inline-block;
   max-width: 100%;
-  padding: 5px 7px;
+  min-height: 40px;
+  padding: 8px 10px;
   border: 1px solid #53677f;
-  border-radius: 6px;
-  background: #1b293b;
-  color: #8fc5ff;
+  border-radius: 9px;
+  background: #24364c;
+  color: #ffffff;
   font: inherit;
+  font-size: .95rem;
   overflow-wrap: anywhere;
+  word-break: break-word;
+  white-space: normal;
   text-align: left;
   cursor: pointer;
   -webkit-tap-highlight-color: transparent;
 }
-.copy-host:active { background: #2b4059; }
+.copy-host:active { background: #344b66; }
 .copy-status {
   display: inline-block;
   margin-left: 6px;
-  color: #218838;
+  color: #55d68b;
   font-size: .85em;
   font-weight: 700;
+}
+@media (max-width: 640px) {
+  body { font-size: 15px; }
+  .markdown-body, main, article, .container-lg, .wrapper {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+  table, tbody { display: block; width: 100%; }
+  thead { display: none; }
+  tbody { display: grid; gap: 12px; }
+  tr {
+    display: grid;
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid #34465c;
+    border-radius: 14px;
+    background: #1b293b;
+  }
+  td {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    padding: 10px 12px;
+    border: 0;
+    border-bottom: 1px solid #34465c;
+    background: transparent;
+  }
+  td:last-child { border-bottom: 0; }
+  td::before {
+    display: block;
+    margin-bottom: 4px;
+    color: #b6c2d1;
+    font-size: .78rem;
+    font-weight: 700;
+    letter-spacing: .04em;
+  }
+  td:nth-child(1)::before { content: "СЕРВИС"; }
+  td:nth-child(2)::before { content: "АДРЕС ДЛЯ КОПИРОВАНИЯ"; }
+  td:nth-child(3)::before { content: "НАЗНАЧЕНИЕ"; }
+  .copy-host { display: block; width: 100%; }
+  .copy-status { display: block; margin: 5px 0 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; }
 }
 </style>
 
