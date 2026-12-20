@@ -55,8 +55,7 @@ th, td {
   white-space: normal;
 }
 th { background: #24364c; }
-td { background: #1b293b; }
-td, td * { color: #000000 !important; }
+td { background: #ffffff; color: #000000; }
 
 pre, code { max-width: 100%; white-space: pre-wrap; overflow-wrap: anywhere; }
 .copy-host {
@@ -112,7 +111,7 @@ pre, code { max-width: 100%; white-space: pre-wrap; overflow-wrap: anywhere; }
     overflow: hidden;
     border: 1px solid #344b63;
     border-radius: 13px;
-    background: #1b293b;
+    background: #ffffff;
   }
   td {
     display: block;
