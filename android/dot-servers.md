@@ -8,6 +8,11 @@
 
 
 <style>
+html, body { max-width: 100%; overflow-x: clip; }
+*, *::before, *::after { box-sizing: border-box; }
+table { display: block; width: 100%; max-width: 100%; overflow-x: auto; }
+th, td { white-space: normal; overflow-wrap: anywhere; word-break: break-word; }
+pre, code { max-width: 100%; overflow-wrap: anywhere; }
 .copy-host {
   display: inline-block;
   max-width: 100%;

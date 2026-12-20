@@ -18,6 +18,7 @@
       --line: #34465c;
     }
     * { box-sizing: border-box; }
+    html, body { max-width: 100%; overflow-x: clip; }
     body {
       margin: 0;
       min-height: 100vh;
@@ -94,6 +95,15 @@
     }
     .note strong { color: var(--text); }
     footer { padding: 24px 4px 0; color: #8998aa; text-align: center; font-size: .8rem; }
+    @media (max-width: 600px) {
+      body { padding: 18px 12px 28px; }
+      header { padding: 24px 2px 20px; }
+      .choice { gap: 12px; min-height: 88px; padding: 15px; }
+      .symbol { flex-basis: 44px; width: 44px; height: 44px; font-size: 1.4rem; }
+      .copy small { font-size: .84rem; }
+      .arrow { flex: 0 0 auto; }
+      .note { padding: 14px; overflow-wrap: anywhere; }
+    }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { transition: none !important; }
     }
