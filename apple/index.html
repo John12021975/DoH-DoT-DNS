@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Загрузка и установка DNS-профиля для iPhone, iPad и Mac.">
+  <title>Apple — DNS-профиль</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #101827;
+      --panel: #1b293b;
+      --text: #f4f7fb;
+      --muted: #b6c2d1;
+      --accent: #79b8ff;
+      --line: #34465c;
+    }
+    * { box-sizing: border-box; }
+    html, body { width: 100%; max-width: 100%; overflow-x: clip; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 22px 14px 34px;
+      background: radial-gradient(ellipse at 50% -15%, #29415e 0, var(--bg) 58%);
+      color: var(--text);
+      font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    main { width: min(100%, 620px); margin: 0 auto; }
+    header { padding: 25px 4px 20px; text-align: center; }
+    .eyebrow {
+      margin: 0 0 10px;
+      color: var(--accent);
+      font-size: .78rem;
+      font-weight: 700;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+    h1 { margin: 0; font-size: clamp(1.8rem, 7vw, 2.6rem); line-height: 1.15; letter-spacing: -.035em; }
+    .intro { max-width: 490px; margin: 13px auto 0; color: var(--muted); }
+    .panel {
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: 17px;
+      background: rgb(27 41 59 / 94%);
+    }
+    .download {
+      display: flex;
+      min-height: 54px;
+      align-items: center;
+      justify-content: center;
+      margin: 18px 0 12px;
+      padding: 12px 16px;
+      border: 1px solid var(--accent);
+      border-radius: 12px;
+      background: linear-gradient(180deg, #365778 0%, #243d59 100%);
+      color: #fff;
+      font-size: 1.05rem;
+      font-weight: 800;
+      text-align: center;
+      text-decoration: none;
+      box-shadow: 0 3px 0 #142235, inset 0 1px 0 rgb(255 255 255 / 13%);
+    }
+    .download:active { transform: translateY(1px); }
+    h2 { margin: 19px 0 8px; font-size: 1.08rem; }
+    ol { margin: 8px 0 0; padding-left: 22px; color: #d7e0eb; }
+    li { padding: 3px 0; }
+    .note {
+      margin-top: 16px;
+      padding: 12px 14px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      color: var(--muted);
+      font-size: .9rem;
+    }
+    .back {
+      display: inline-block;
+      margin-top: 19px;
+      color: var(--accent);
+      font-weight: 650;
+      text-decoration: none;
+    }
+    footer { padding-top: 22px; color: #8998aa; text-align: center; font-size: .8rem; }
+    @media (max-width: 600px) {
+      body { padding: 15px 12px 26px; font-size: 15px; }
+      header { padding: 20px 2px 17px; }
+      .panel { padding: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">DNS · DoH · Apple</p>
+      <h1>DNS-профиль для Apple</h1>
+      <p class="intro">Один профиль с 28 конфигурациями DNS-over-HTTPS для iPhone, iPad и Mac.</p>
+    </header>
+
+    <section class="panel" aria-label="Загрузка и установка DNS-профиля">
+      <strong>Загрузите профиль на своё устройство:</strong>
+      <a class="download" href="https://github.com/John12021975/DoH-DoT-DNS/releases/download/apple-dns-v1/doh-profile.mobileconfig">↓ Скачать DNS-профиль</a>
+
+      <h2>Установка на iPhone или iPad</h2>
+      <ol>
+        <li>Откройте приложение «Настройки».</li>
+        <li>Нажмите «Профиль загружен».</li>
+        <li>Выберите «Установить» и подтвердите установку.</li>
+      </ol>
+
+      <h2>Установка на Mac</h2>
+      <p>Откройте загруженный файл и следуйте инструкциям macOS.</p>
+
+      <div class="note">Профиль содержит настройки сторонних DNS-провайдеров. Устанавливайте его, только если доверяете выбранным провайдерам.</div>
+    </section>
+
+    <a class="back" href="../index.html">← Вернуться к выбору устройства</a>
+    <footer>Коллекция DNS-конфигураций · Материалы для самостоятельной настройки</footer>
+  </main>
+</body>
+</html>
