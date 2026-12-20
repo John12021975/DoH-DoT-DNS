@@ -56,6 +56,8 @@ th, td {
 }
 th { background: #24364c; }
 td { background: #1b293b; }
+td, td * { color: #000000 !important; }
+
 pre, code { max-width: 100%; white-space: pre-wrap; overflow-wrap: anywhere; }
 .copy-host {
   display: inline-flex !important;
@@ -126,7 +128,7 @@ pre, code { max-width: 100%; white-space: pre-wrap; overflow-wrap: anywhere; }
   td::before {
     display: block;
     margin-bottom: 5px;
-    color: #b6c2d1;
+    color: #000000 !important;
     font-size: .76rem;
     font-weight: 700;
     letter-spacing: .04em;
